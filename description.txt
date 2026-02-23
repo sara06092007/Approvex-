@@ -1,0 +1,9 @@
+Approvex is a smart academic approval system.
+
+Students submit requests.
+Professors verify.
+HOD reviews.
+Dean approves.
+Principal gives approval.
+
+This reduces paperwork and saves time.
